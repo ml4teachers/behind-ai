@@ -9,6 +9,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion'
+import { ExplainerVideoAccordionItem } from '@/components/explainer-video'
 import { AttentionExplorer } from '@/components/visualizations/attention-explorer'
 import { AttentionMechanism } from '@/components/visualizations/attention-mechanism'
 import { useTranslations } from '@/lib/i18n/use-translations'
@@ -37,6 +38,10 @@ export default function AttentionPage() {
       {/* Vertiefung (Mechanik) + Mehr dazu (Prosa) */}
       <div className="border-t">
         <Accordion type="single" collapsible>
+          <ExplainerVideoAccordionItem
+            slug="attention"
+            title={t('attention.title')}
+          />
           <AccordionItem value="mech">
             <AccordionTrigger className="text-base">{t('attention.mechTitle')}</AccordionTrigger>
             <AccordionContent className="space-y-4">

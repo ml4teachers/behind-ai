@@ -48,3 +48,15 @@ gcp-service-account.json
 
 # Claude Code – lokale Einstellungen (launch.json darf committed werden)
 .claude/settings.local.json
+
+# Manim Erklärvideo-Pipeline (Build-Artefakte & Python-Venv)
+/videos/.venv
+/videos/media
+/videos/.cache
+/videos/__pycache__
+/videos/**/__pycache__
+
+# Gerenderte Erklärvideos (lokal für pnpm dev; Produktion liegt auf Cloudflare R2)
+/public/videos/*.mp4
+/public/videos/*.poster.png
+/public/videos/*.vtt

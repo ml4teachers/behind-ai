@@ -8,6 +8,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion'
+import { ExplainerVideoAccordionItem } from '@/components/explainer-video'
 import { AgentLoop } from '@/components/visualizations/agent-loop'
 import { useTranslations } from '@/lib/i18n/use-translations'
 import { GlossaryText } from '@/components/glossary/glossary-text'
@@ -33,6 +34,10 @@ export default function AgentsPage() {
       {/* Mehr dazu (optional aufklappbar) */}
       <div className="border-t">
         <Accordion type="single" collapsible>
+          <ExplainerVideoAccordionItem
+            slug="agents"
+            title={t('agents.title')}
+          />
           <AccordionItem value="more" className="border-b-0">
             <AccordionTrigger className="text-base">{t('common.moreAbout')}</AccordionTrigger>
             <AccordionContent className="space-y-4 text-base leading-relaxed text-muted-foreground">

@@ -8,6 +8,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion'
+import { ExplainerVideoAccordionItem } from '@/components/explainer-video'
 import { BiasLab } from '@/components/visualizations/bias-lab'
 import { useTranslations } from '@/lib/i18n/use-translations'
 import { GlossaryText } from '@/components/glossary/glossary-text'
@@ -33,6 +34,10 @@ export default function BiasPage() {
       {/* Mehr dazu (optional aufklappbar) */}
       <div className="border-t">
         <Accordion type="single" collapsible>
+          <ExplainerVideoAccordionItem
+            slug="bias"
+            title={t('bias.title')}
+          />
           <AccordionItem value="more" className="border-b-0">
             <AccordionTrigger className="text-base">{t('common.moreAbout')}</AccordionTrigger>
             <AccordionContent className="space-y-4 text-base leading-relaxed text-muted-foreground">

@@ -8,6 +8,7 @@ import {
   AccordionTrigger,
 } from '@/components/ui/accordion'
 import { EmbeddingsMap } from '@/components/visualizations/embeddings-map'
+import { ExplainerVideoAccordionItem } from '@/components/explainer-video'
 import { useTranslations } from '@/lib/i18n/use-translations'
 import { GlossaryText } from '@/components/glossary/glossary-text'
 import Link from 'next/link'
@@ -30,9 +31,13 @@ export default function EmbeddingsPage() {
         <p className="text-sm text-muted-foreground"><GlossaryText>{t('embeddings.caption')}</GlossaryText></p>
       </section>
 
-      {/* Mehr dazu (optional aufklappbar) */}
+      {/* Erklärvideo + Mehr dazu (optional aufklappbar) */}
       <div className="border-t">
         <Accordion type="single" collapsible>
+          <ExplainerVideoAccordionItem
+            slug="embeddings"
+            title={t('embeddings.title')}
+          />
           <AccordionItem value="more" className="border-b-0">
             <AccordionTrigger className="text-base">{t('common.moreAbout')}</AccordionTrigger>
             <AccordionContent className="space-y-4 text-base leading-relaxed text-muted-foreground">

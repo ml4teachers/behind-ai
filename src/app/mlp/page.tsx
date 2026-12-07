@@ -8,6 +8,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion'
+import { ExplainerVideoAccordionItem } from '@/components/explainer-video'
 import { MlpLab } from '@/components/visualizations/mlp-lab'
 import { useTranslations } from '@/lib/i18n/use-translations'
 import { GlossaryText } from '@/components/glossary/glossary-text'
@@ -33,6 +34,10 @@ export default function MlpPage() {
       {/* Mehr dazu */}
       <div className="border-t">
         <Accordion type="single" collapsible>
+          <ExplainerVideoAccordionItem
+            slug="mlp"
+            title={t('mlp.title')}
+          />
           <AccordionItem value="more" className="border-b-0">
             <AccordionTrigger className="text-base">{t('common.moreAbout')}</AccordionTrigger>
             <AccordionContent className="space-y-4 text-base leading-relaxed text-muted-foreground">

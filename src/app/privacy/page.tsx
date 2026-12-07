@@ -8,6 +8,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion'
+import { ExplainerVideoAccordionItem } from '@/components/explainer-video'
 import { ShieldCheck, Sparkles, Wrench } from 'lucide-react'
 import { MessageCheck } from '@/components/visualizations/message-check'
 import { useTranslations } from '@/lib/i18n/use-translations'
@@ -57,6 +58,10 @@ export default function PrivacyPage() {
       {/* Mehr dazu: Schweizer Schulkontext + Quelle */}
       <div className="border-t">
         <Accordion type="single" collapsible>
+          <ExplainerVideoAccordionItem
+            slug="privacy"
+            title={t('privacy.title')}
+          />
           <AccordionItem value="more" className="border-b-0">
             <AccordionTrigger className="text-base">{t('common.moreAbout')}</AccordionTrigger>
             <AccordionContent className="space-y-4 text-base leading-relaxed text-muted-foreground">

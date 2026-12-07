@@ -1,0 +1,18 @@
+[project]
+name = "behind-ai-videos"
+version = "0.1.0"
+description = "3Blue1Brown-style explainer videos for behind-ai.ch built with Manim and Neural TTS"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "boto3>=1.44.19",
+    "google-auth>=2.63.3",
+    "google-genai>=3.7.0",
+    "manim>=0.19.0",
+    "numpy>=1.26.0",
+    "pillow>=10.0.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
+
+[tool.uv]
+package = false

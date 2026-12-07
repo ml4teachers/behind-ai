@@ -81,6 +81,9 @@ export const messages: Record<Locale, Record<string, string>> = {
 
     // --- Seiten-Pattern (gemeinsam) ---
     'common.moreAbout': 'Mehr dazu',
+    'common.explainerVideo': 'Erklärvideo ansehen',
+    'common.explainerVideoSubtitles': 'Deutsch',
+    'common.explainerVideoFallback': 'Dein Browser unterstützt das HTML5-Videoelement nicht.',
     'common.back': 'Zurück',
     'common.reset': 'Zurücksetzen',
 
@@ -1428,6 +1431,9 @@ export const messages: Record<Locale, Record<string, string>> = {
 
     // --- Page pattern (shared) ---
     'common.moreAbout': 'Learn more',
+    'common.explainerVideo': 'Watch explainer video',
+    'common.explainerVideoSubtitles': 'English',
+    'common.explainerVideoFallback': 'Your browser does not support the HTML5 video element.',
     'common.back': 'Back',
     'common.reset': 'Reset',
 
