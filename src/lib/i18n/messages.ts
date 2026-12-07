@@ -1297,7 +1297,7 @@ export const messages: Record<Locale, Record<string, string>> = {
     'resources.subtitle': 'Weiterführende Erklärungen – und wie diese Seite entstanden ist.',
     'resources.aboutTitle': 'Über diese Webseite',
     'resources.aboutP1': 'Diese Seite ist ein Freizeitprojekt mit einem einfachen Ziel: komplexe KI-Themen so aufzubereiten, dass man sie ausprobieren kann, statt nur darüber zu lesen – besonders für Lehrpersonen und Menschen aus dem Schulfeld, die eine einfache, ehrliche Vorstellung davon suchen, wie KI funktioniert.',
-    'resources.aboutP2': 'Sie startete im März 2025 als Experiment mit dem damals neuen Claude Code von Anthropic und wurde danach mit verschiedenen KI-Assistenten weiterentwickelt (u.&nbsp;a. Gemini&nbsp;2.5&nbsp;Pro). Das aktuelle, grosse Redesign (Juni&nbsp;2026) entstand wieder mit Claude Code – in rund einem Tag. Eine Zeitleiste steht weiter unten unter Update-Geschichte.',
+    'resources.aboutP2': 'Sie startete im März 2025 als Experiment mit dem damals neuen Claude Code von Anthropic und wurde danach mit verschiedenen KI-Assistenten weiterentwickelt (u. a. Gemini 2.5 Pro). Das grosse Redesign (Juni 2026) entstand wieder mit Claude Code – und im Dezember 2026 kamen mit Gemini 4 Neon in Antigravity 42 zweisprachige Erklärvideos dazu. Eine Zeitleiste steht weiter unten unter Update-Geschichte.',
     'resources.vibeTitle': 'Ein Wort zur Entstehung: „Vibe Coding"',
     'resources.vibeP1': 'Der Begriff wurde 2025 zum Collins-Wort des Jahres – und ist inzwischen fast ein Schimpfwort. Fachleute, die LLM-Agenten ernsthaft einsetzen, sprechen lieber von „AI-Assisted Engineering": Sie lesen, testen und verstehen den generierten Code, statt ihn blind zu übernehmen (Karpathy selbst nannte „Vibe Coding" 2026 bereits „passé"). Für mich ist das vor allem Semantik.',
     'resources.vibeP2': 'Für eine Frontend-Designerin ist eine so entstandene Seite vielleicht „AI-Slop". Aber für jemanden aus dem Schulfeld, der einfach verstehen möchte, wie KI funktioniert, bietet sie Hands-On-Übungen, die ohne solche Werkzeuge schlicht nicht existieren würden. Genau darin liegt der Wert: nicht in perfektem Code, sondern darin, dass Erklärungen plötzlich anfassbar werden.',
@@ -1327,6 +1327,9 @@ export const messages: Record<Locale, Record<string, string>> = {
     'resources.history3Date': 'Juni 2026',
     'resources.history3Title': 'Grosses Redesign (mit Claude Code)',
     'resources.history3Body': 'Durchgehend echte Modell-Experimente statt vorgefertigter Skripte: ein winziges Sprachmodell, das live im Browser trainiert; ein selbst trainiertes Belohnungsmodell (RLHF); eine echte Retrieval-Pipeline (RAG); Chain-of-Thought und RLVR mit echtem Prüfer; eine Bedeutungs-Landkarte für Embeddings; die Tokenisierung von Bildern. Dazu Dark-Mode, wählbare Akzentfarben und eine zweisprachige Grundlage.',
+    'resources.history4Date': 'Dezember 2026',
+    'resources.history4Title': '42 Erklärvideos im 3Blue1Brown-Stil (mit Gemini 4 Neon in Antigravity)',
+    'resources.history4Body': 'Alle 21 Unterseiten bekommen ein eigenes, zweisprachiges Erklärvideo (Deutsch & Englisch, inkl. Untertiteln). Animiert mit Manim – der offenen Animations-Engine, die auf 3Blue1Brown (Grant Sanderson) zurückgeht –, abgestimmt auf Schrift und Farben von behind-ai.ch, vertont mit Gemini 3.8 TTS und ausgeliefert über Cloudflare R2. Pipeline und alle 42 Videos entstanden an einem Abend mit Gemini 4 Neon in Antigravity.',
     'resources.backBtn': 'Zurück zur Einführung',
 
     // --- impressum/page.tsx ---
@@ -2642,7 +2645,7 @@ export const messages: Record<Locale, Record<string, string>> = {
     'resources.subtitle': 'Further explanations – and how this site came to be.',
     'resources.aboutTitle': 'About this website',
     'resources.aboutP1': 'This site is a hobby project with one simple goal: to make complex AI topics something you can try out rather than just read about – especially for teachers and people from education who want a clear, honest picture of how AI works.',
-    'resources.aboutP2': 'It started in March 2025 as an experiment with the then-new Claude Code from Anthropic and was then developed further with various AI assistants (including Gemini 2.5 Pro). The current major redesign (June 2026) was built with Claude Code again – in roughly one day. A timeline is further below under Update history.',
+    'resources.aboutP2': 'It started in March 2025 as an experiment with the then-new Claude Code from Anthropic and was then developed further with various AI assistants (including Gemini 2.5 Pro). The major redesign (June 2026) was built with Claude Code again – and in December 2026, 42 bilingual explainer videos were added with Gemini 4 Neon in Antigravity. A timeline is further below under Update history.',
     'resources.vibeTitle': 'A word on how it was built: "Vibe Coding"',
     'resources.vibeP1': 'The term became Collins\'s word of the year in 2025 – and has since become almost a slur. Practitioners who use LLM agents seriously prefer "AI-Assisted Engineering": they read, test and understand the generated code rather than taking it blindly (Karpathy himself called "Vibe Coding" "passé" in 2026). For me it is mostly semantics.',
     'resources.vibeP2': 'For a front-end designer this kind of site might be "AI-Slop". But for someone from education who simply wants to understand how AI works, it offers hands-on exercises that simply would not exist without such tools. That is where the value lies: not in perfect code, but in making explanations suddenly tangible.',
@@ -2672,6 +2675,9 @@ export const messages: Record<Locale, Record<string, string>> = {
     'resources.history3Date': 'June 2026',
     'resources.history3Title': 'Major redesign (with Claude Code)',
     'resources.history3Body': 'Real model experiments throughout instead of canned scripts: a tiny language model that trains live in the browser; a self-trained reward model (RLHF); a real retrieval pipeline (RAG); chain-of-thought and RLVR with a real verifier; a meaning map for embeddings; the tokenisation of images. Plus dark mode, selectable accent colours and a bilingual foundation.',
+    'resources.history4Date': 'December 2026',
+    'resources.history4Title': '42 explainer videos in 3Blue1Brown style (with Gemini 4 Neon in Antigravity)',
+    'resources.history4Body': 'All 21 subpages receive their own bilingual explainer video (German & English, including subtitles). Animated with Manim – the open-source animation engine originating from 3Blue1Brown (Grant Sanderson) –, styled in the behind-ai.ch design system, narrated with Gemini 3.8 TTS and hosted on Cloudflare R2. The entire pipeline and all 42 videos were created in a single evening with Gemini 4 Neon in Antigravity.',
     'resources.backBtn': 'Back to introduction',
 
     // --- impressum/page.tsx ---

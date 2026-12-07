@@ -244,6 +244,9 @@ export default function ResourcesPage() {
           <TimelineItem date={t('resources.history3Date')} title={t('resources.history3Title')}>
             {t('resources.history3Body')}
           </TimelineItem>
+          <TimelineItem date={t('resources.history4Date')} title={t('resources.history4Title')}>
+            {t('resources.history4Body')}
+          </TimelineItem>
         </ol>
       </section>
 
